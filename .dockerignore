@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.git
+.gitignore
+data/
+keys/
+certs/
+logs/
+CSV_logs/
+*.db
+*.key
+*.enc
+*.jsonl
+.venv/
+venv/

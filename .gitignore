@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+# Sensitive PKI material - never commit these
+keys/
+certs/
+data/*.key
+data/revoked.json
+data/fim_storage.db
+
+# Logs and generated reports
+logs/
+CSV_logs/
+
+.venv/
+venv/
